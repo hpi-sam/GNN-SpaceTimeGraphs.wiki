@@ -1,6 +1,6 @@
 # Datasets
 
-[How to generate the .npz files? What do they represent?]
+[How to generate the .npz files? - Option: create it by running a setup file]
 
 [Explanation instant-to-instance]
 
