@@ -1,6 +1,9 @@
 # Datasets
 
 [How to generate the .npz files? - Option: create it by running a setup file]
+To do: setup.py
+--output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
+--output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=False
 
 [Explanation instant-to-instance]
 
