@@ -7,7 +7,7 @@ To do: setup.py
 
 --output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
 
---output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=False
+--output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 # without sts arg
 
 [Explanation instant-to-instance]
 
