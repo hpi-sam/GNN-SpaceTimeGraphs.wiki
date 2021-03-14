@@ -16,16 +16,21 @@ export fileid=1pAGRfzMx6K9WWsfDcD1NMbIif0T0saFC
 export filename=data/metr_la/metr-la.h5
 wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
 
-export fileid=1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/
+export fileid=1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq
 export filename=data/pems_bay/pems-bay.h5
 wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
 
 # Run utils script to process the data that is going to be used
-python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
-python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5
-python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5 --sts=True
-python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5
+python utils.py --output_dir=data/metr_la \
+                    --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
+python utils.py --output_dir=data/metr_la \
+                    --traffic_df_filename=data/metr_la/metr-la.h5
+python utils.py --output_dir=data/metr_la \
+                    --traffic_df_filename=data/pems_bay/pems-bay.h5 --sts=True
+python utils.py --output_dir=data/metr_la \
+                    --traffic_df_filename=data/pems_bay/pems-bay.h5
 ```
+
 If you find any problems with `wget [...]`, you can manually download the datasets from [this repo](https://drive.google.com/file/d/1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/view?usp=sharing)
 
 To train a model, run the following command from the `GNN-SpaceTimeGraphs` folder 
