@@ -26,9 +26,9 @@ python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/metr_la
 python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5 --sts=True
 python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5
 ```
-Now you can train a model by calling `run.py`
+If you find any problems with `wget [...]`, you can manually download the datasets from [this repo](https://drive.google.com/file/d/1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/view?usp=sharing)
 
-From the `GNN-SpaceTimeGraphs` folder, run:
+Now you can train a model by calling `run.py`. From the `GNN-SpaceTimeGraphs` folder, run
 
 ```bash
 python gnn/train.py -c configs/p3d.yml --toy_data
