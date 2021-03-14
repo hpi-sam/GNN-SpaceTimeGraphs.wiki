@@ -35,6 +35,6 @@ If you find any problems with `wget [...]`, you can manually download the datase
 
 To train a model, run the following command from the `GNN-SpaceTimeGraphs` folder 
 ```bash
-python gnn/run.py -c configs/p3d.yml --toy_data
+python run.py -c configs/p3d.yml --toy_data
 ```
 
