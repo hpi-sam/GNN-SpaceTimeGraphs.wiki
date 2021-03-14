@@ -1,51 +1,34 @@
 Installation
-# Go to the directory where the repo will be installed 
+
+```bash
+
+# Clone git repo && create a new env with required libraries
 git clone https://github.com/hpi-sam/GNN-SpaceTimeGraphs.git
 cd GNN-SpaceTimeGraphs
+conda env create -f environment.yml
+conda activate gnn-env
 
+# Download the metr-la and pems-bay data from 
+# https://drive.google.com/file/d/1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/view?usp=sharing
 export fileid=1pAGRfzMx6K9WWsfDcD1NMbIif0T0saFC
-
 export filename=data/metr_la/metr-la.h5
-
 wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
 
 export fileid=1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/
-
 export filename=data/pems_bay/pems-bay.h5
-
 wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
 
+# Run utils script to process the data that is going to be used
+python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
+python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5
+python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5 --sts=True
+python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_bay/pems-bay.h5
+```
+Now you can train a model by calling `run.py`
 
-- todo:
+From the `GNN-SpaceTimeGraphs` folder, run:
 
+```bash
+python gnn/train.py -c configs/p3d.yml --toy_data
+```
 
-requirements.txt
-
-numpy
-
-torch
-
-tqdm
-
-configargparse
-
-pandas 
-
-scipy
-
-PyYAML
-
-# Datasets
-
-[How to generate the .npz files? - Option: create it by running a setup file]
-
-**Remember to have the `.h5` files within their respective `data` folders.**
-To do: setup.py
-
---output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 --sts=True
-
---output_dir=data/metr_la --traffic_df_filename=data/metr_la/metr-la.h5 # without sts arg
-
-[Explanation instant-to-instance]
-
-[Explanation sequence-to-sequence]
