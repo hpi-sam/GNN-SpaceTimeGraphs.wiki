@@ -28,9 +28,8 @@ python gnn/utils.py --output_dir=data/metr_la --traffic_df_filename=data/pems_ba
 ```
 If you find any problems with `wget [...]`, you can manually download the datasets from [this repo](https://drive.google.com/file/d/1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/view?usp=sharing)
 
-Now you can train a model by calling `run.py`. From the `GNN-SpaceTimeGraphs` folder, run
-
+To train a model, run the following command from the `GNN-SpaceTimeGraphs` folder 
 ```bash
-python gnn/train.py -c configs/p3d.yml --toy_data
+python gnn/run.py -c configs/p3d.yml --toy_data
 ```
 
