@@ -1,25 +1,39 @@
 Installation
-`# Go to the directory where the repo will be installed `
-`git clone https://github.com/hpi-sam/GNN-SpaceTimeGraphs.git `
-`cd GNN-SpaceTimeGraphs `
+# Go to the directory where the repo will be installed 
+git clone https://github.com/hpi-sam/GNN-SpaceTimeGraphs.git
+cd GNN-SpaceTimeGraphs
 
-`export fileid=1pAGRfzMx6K9WWsfDcD1NMbIif0T0saFC `
-`export filename=data/metr_la/metr-la.h5 `
-`wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid `
+export fileid=1pAGRfzMx6K9WWsfDcD1NMbIif0T0saFC
 
-`export fileid=1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/ `
-`export filename=data/pems_bay/pems-bay.h5                `
-`wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid `
+export filename=data/metr_la/metr-la.h5
 
-- todo: 
-`requirements.txt `
-`numpy `
-`torch `
-`tqdm `
-`configargparse `
-`pandas `
-`scipy `
-`PyYAML `
+wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
+
+export fileid=1wD-mHlqAb2mtHOe_68fZvDh1LpDegMMq/
+
+export filename=data/pems_bay/pems-bay.h5
+
+wget -O $filename 'https://drive.google.com/uc?export=download&id='$fileid
+
+
+- todo:
+
+
+requirements.txt
+
+numpy
+
+torch
+
+tqdm
+
+configargparse
+
+pandas 
+
+scipy
+
+PyYAML
 
 # Datasets
 
