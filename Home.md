@@ -1,4 +1,6 @@
-Installation
+# Installation
+
+From your terminal, run the following commands sequentially
 
 ```bash
 
