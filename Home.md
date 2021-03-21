@@ -100,3 +100,31 @@ Datasets:
   - Performance P3D not in general
   - Avoid by having at least 2 samples for each concept
   - 2 Datasets
+
+## Aproach
+
+  - Highlevel description of the work:
+    - Measure the effect of learnable laplacian vs pre-defined based on human knowledge.
+    - we do the above with spectral convolution and spacial convolution.
+    - table with with model names and their explanations.
+  - summary of the next subsections.
+  - Model:
+    - start by introducing the architecture
+      - Linear layer
+      - Dropout
+      - P3D:
+        - Blocks A, B, C; Downsample, spacial and temporal convolution, Upsample, Batch Norm, Relu
+        - Upsample
+      - Graph convolution(s)
+  - Combining convolution operators:
+    - Recapping Global SLC
+    - The idea of substituting the dynamic part of SLC by attention
+    - recap ASGCP
+  - Experimental Setup:
+    - Basically talk about the config files 
+    - Hyper params (batch size, bottle neck chans, learning rate,...)
+    - Forcast horizon
+    - Datasets
+    - Loss function
+    - Train, val test split (70, 10, 20) (split in time why?)
+    - Explain that we pick the model parameters by the best val resoults
