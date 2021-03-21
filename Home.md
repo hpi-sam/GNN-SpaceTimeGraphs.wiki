@@ -127,4 +127,14 @@ Datasets:
     - Datasets
     - Loss function
     - Train, val test split (70, 10, 20) (split in time why?)
-    - Explain that we pick the model parameters by the best val resoults
+    - Explain that we pick the model parameters by the best val results
+
+
+## Results
+
+- intro to results:
+  - which metrics and why,
+  - which comparisons will be made,
+  - conf intervals
+  - Quick exposition of results
+- tables with metrics
